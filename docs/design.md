@@ -17,7 +17,9 @@ shows it in the menu bar.
 
 ## Non-goals
 
-- Linux and Windows. `gradleq status` shows the same in a terminal.
+- Linux. `gradleq status` shows the same in a terminal.
+- Windows, in this repository: [gradle-queue-tray](https://github.com/xelon-ua/gradle-queue-tray)
+  is the app for it, a project of its own that reads the same `gradleq watch`.
 - Submitting builds, or changing the settings of the queue.
 - A signed download. It is built from source.
 

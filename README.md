@@ -2,7 +2,8 @@
 
 The queue of [gradle-queue](https://github.com/xelon-ua/gradle-queue) in the macOS menu bar. gradle-queue lets
 the Gradle builds of several coding agents take turns on one computer; this app shows what builds, what waits
-and why.
+and why. On Windows the same is
+[gradle-queue-tray](https://github.com/xelon-ua/gradle-queue-tray).
 
 ![The panel: load, budget and jobs](docs/panel.png)
 
